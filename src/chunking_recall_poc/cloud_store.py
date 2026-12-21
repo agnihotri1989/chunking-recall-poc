@@ -14,7 +14,7 @@ from qdrant_client.models import (
     PointStruct,
     VectorParams,
 )
-from chunking_recall_poc.chunkers import ChildChunk, ChunkStrategy, SearchHit
+from chunking_recall_poc.schemas import ChildChunk, ChunkStrategy, SearchHit
 
 load_dotenv()
 
